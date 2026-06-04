@@ -1,0 +1,36 @@
+{
+  "products": [
+    {"name": "西红柿", "category": "蔬菜", "unit": "公斤"},
+    {"name": "黄瓜", "category": "蔬菜", "unit": "公斤"},
+    {"name": "白菜", "category": "蔬菜", "unit": "公斤"},
+    {"name": "萝卜", "category": "蔬菜", "unit": "公斤"},
+    {"name": "土豆", "category": "蔬菜", "unit": "公斤"},
+    {"name": "苹果", "category": "水果", "unit": "公斤"},
+    {"name": "香蕉", "category": "水果", "unit": "公斤"},
+    {"name": "橙子", "category": "水果", "unit": "公斤"},
+    {"name": "葡萄", "category": "水果", "unit": "公斤"},
+    {"name": "西瓜", "category": "水果", "unit": "公斤"},
+    {"name": "水稻", "category": "粮食", "unit": "吨"},
+    {"name": "小麦", "category": "粮食", "unit": "吨"},
+    {"name": "玉米", "category": "粮食", "unit": "吨"},
+    {"name": "大豆", "category": "粮食", "unit": "吨"},
+    {"name": "猪肉", "category": "畜牧", "unit": "公斤"},
+    {"name": "牛肉", "category": "畜牧", "unit": "公斤"},
+    {"name": "鸡肉", "category": "畜牧", "unit": "公斤"},
+    {"name": "鸡蛋", "category": "畜牧", "unit": "公斤"},
+    {"name": "草鱼", "category": "水产", "unit": "公斤"},
+    {"name": "鲤鱼", "category": "水产", "unit": "公斤"}
+  ],
+  "regions": [
+    {"name": "北京市", "province": "北京"},
+    {"name": "上海市", "province": "上海"},
+    {"name": "广州市", "province": "广东"},
+    {"name": "深圳市", "province": "广东"},
+    {"name": "杭州市", "province": "浙江"},
+    {"name": "南京市", "province": "江苏"},
+    {"name": "成都市", "province": "四川"},
+    {"name": "武汉市", "province": "湖北"},
+    {"name": "西安市", "province": "陕西"},
+    {"name": "郑州市", "province": "河南"}
+  ]
+}
